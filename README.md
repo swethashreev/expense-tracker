@@ -20,3 +20,5 @@ The schema creates `transactions` and `budgets`, enables row-level security, and
 ## Deploy
 
 Build with `npm run build`; serve the generated `dist/` directory with any static host (Vercel, Netlify, Cloudflare Pages, etc.). Configure both `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` as build-time environment variables and add the public site URL to Supabase's redirect allowlist. For SPA hosting, configure unknown paths to fall back to `index.html`.
+
+Deployed successfully using Cloudflare Workers.
